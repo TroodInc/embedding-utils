@@ -1,5 +1,5 @@
 {
-  "name": "@openclaw/semantic-skills",
+  "name": "@contentengine/semantic-skills",
   "version": "0.1.0",
   "description": "Semantic embeddings, similarity search, and clustering utilities",
   "type": "module",
